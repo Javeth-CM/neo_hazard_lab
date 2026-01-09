@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+
+# Envs
+.venv/
+venv/
+neohazardenv/
+
+# Outputs
+app.log
+models/
+reports/
+
+# Data (keep raw out of git; students can re-fetch)
+data/raw/
